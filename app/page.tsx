@@ -675,32 +675,7 @@ export default function SigiloX() {
                     </div>
                   </div>
 
-                  {/* Customer experiences */}
                   <div className="text-center mb-8 sm:mb-12">
-                    <h3 className="text-lg sm:text-2xl md:text-3xl font-bold text-[#333333] mb-6 sm:mb-8 px-2">
-                      CUSTOMER EXPERIENCES
-                    </h3>
-
-                    <div className="max-w-3xl mx-auto space-y-5 sm:space-y-6 mb-6 sm:mb-8">
-                      {[1, 2, 3].map((number) => (
-                        <div key={number} className="testimonial-card bg-white rounded-xl shadow-lg p-4 sm:p-5 flex items-start gap-4">
-                          <div className="w-12 h-12 sm:w-14 sm:h-14 rounded-full flex items-center justify-center flex-shrink-0 border-2 border-gray-200 shadow-sm" aria-hidden="true">
-                            <User className="w-6 h-6 text-gray-400" />
-                          </div>
-                          <div className="flex-1 min-w-0 text-left">
-                            <div className="mb-2">
-                              <p className="font-bold text-[#333333] text-base sm:text-lg">Customer story</p>
-                            </div>
-                            <div className="mb-3">
-                              <p className="text-[#444444] text-base sm:text-lg leading-relaxed font-normal">
-                                No verified customer story is available yet.
-                              </p>
-                            </div>
-                          </div>
-                        </div>
-                      ))}
-                    </div>
-
                     {/* Single CTA Button */}
                     <Button
                       onClick={() => setCurrentStep("form")}
