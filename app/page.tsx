@@ -560,7 +560,7 @@ export default function SigiloX() {
                     transition={{ delay: 0.2 }}
                     className="text-2xl sm:text-3xl md:text-4xl lg:text-6xl font-bold text-white mb-4 px-2 leading-tight"
                   >
-                    They said they don't use Tinder anymore…
+                    Your partner says they&apos;ve never cheated on you...
                     <br />
                     <span className="text-[#FF3B30] text-3xl sm:text-4xl md:text-5xl lg:text-7xl font-extrabold">
                       Really?
@@ -572,7 +572,7 @@ export default function SigiloX() {
                     transition={{ delay: 0.4 }}
                     className="text-[#CCCCCC] mb-6 text-base sm:text-lg md:text-xl px-4 max-w-3xl mx-auto font-medium"
                   >
-                    Dating app tracking technology. 100% confidential.
+                    Infidelity Pro — Explore relationship patterns and communication.
                   </motion.p>
                   <motion.div
                     initial={{ y: 20, opacity: 0 }}
@@ -581,7 +581,7 @@ export default function SigiloX() {
                     className="inline-flex items-center gap-2 bg-green-600/20 text-green-300 px-4 sm:px-6 py-2 sm:py-3 rounded-full text-sm mt-4 border border-green-500/30"
                   >
                     <CheckCircle className="w-4 h-4 sm:w-5 sm:h-5" />
-                    <span className="font-medium">System Updated - June 2025</span>
+                    <span className="font-medium">Relationship patterns</span>
                   </motion.div>
                 </div>
 
@@ -594,20 +594,20 @@ export default function SigiloX() {
                 >
                   <div className="flex items-center gap-3 sm:gap-4 bg-white/10 backdrop-blur-sm text-white px-4 sm:px-6 py-3 sm:py-4 rounded-2xl border border-white/20 hover:bg-white/15 transition-all duration-300">
                     <Activity className="w-5 h-5 sm:w-6 sm:h-6 flex-shrink-0 text-[#00FF99]" />
-                    <span className="font-semibold text-sm sm:text-base">✅ RECENT ACTIVITY ANALYSIS</span>
+                    <span className="font-semibold text-sm sm:text-base">SUSPICIOUS BEHAVIOR</span>
                   </div>
                   <div className="flex items-center gap-3 sm:gap-4 bg-white/10 backdrop-blur-sm text-white px-4 sm:px-6 py-3 sm:py-4 rounded-2xl border border-white/20 hover:bg-white/15 transition-all duration-300">
                     <MapPin className="w-5 h-5 sm:w-6 sm:h-6 flex-shrink-0 text-[#00FF99]" />
-                    <span className="font-semibold text-sm sm:text-base">✅ SUSPICIOUS LOGIN LOCATIONS</span>
+                    <span className="font-semibold text-sm sm:text-base">CHANGES IN DIGITAL HABITS</span>
                   </div>
                   <div className="flex items-center gap-3 sm:gap-4 bg-white/10 backdrop-blur-sm text-white px-4 sm:px-6 py-3 sm:py-4 rounded-2xl border border-white/20 hover:bg-white/15 transition-all duration-300">
                     <Eye className="w-5 h-5 sm:w-6 sm:h-6 flex-shrink-0 text-[#00FF99]" />
-                    <span className="font-semibold text-sm sm:text-base">✅ RECENT PHOTOS AND CONVERSATIONS</span>
+                    <span className="font-semibold text-sm sm:text-base">POTENTIAL SIGNS OF INFIDELITY</span>
                   </div>
                   <div className="flex items-center gap-3 sm:gap-4 bg-white/10 backdrop-blur-sm text-white px-4 sm:px-6 py-3 sm:py-4 rounded-2xl border border-white/20 hover:bg-white/15 transition-all duration-300">
                     <Shield className="w-5 h-5 sm:w-6 sm:h-6 flex-shrink-0 text-[#00FF99]" />
                     <span className="font-semibold text-sm sm:text-base">
-                      ✅ 100% CONFIDENTIAL - THEY'LL NEVER KNOW
+                      COMMUNICATION PATTERNS
                     </span>
                   </div>
                 </motion.div>
@@ -623,10 +623,10 @@ export default function SigiloX() {
                     onClick={() => setCurrentStep("form")}
                     className="bg-gradient-to-r from-[#FF0066] to-[#FF3333] hover:from-[#FF0066] hover:to-[#FF3333] text-white font-bold py-4 sm:py-6 px-8 sm:px-12 text-base sm:text-lg rounded-2xl shadow-2xl hover:shadow-3xl transform hover:scale-105 transition-all duration-300 w-full max-w-md touch-manipulation"
                   >
-                    🚨 START CONFIDENTIAL DETECTION
+                    EXPLORE RELATIONSHIPS
                   </Button>
                   <p className="text-sm text-gray-300 mt-4 font-medium">
-                    Real-time technology. Total secrecy guaranteed.
+                    This experience does not verify infidelity or access private activity.
                   </p>
                 </motion.div>
               </div>
@@ -649,145 +649,56 @@ export default function SigiloX() {
                       <div className="w-12 h-12 sm:w-16 sm:h-16 bg-gradient-to-r from-red-100 to-red-200 rounded-2xl flex items-center justify-center mx-auto mb-3 sm:mb-4">
                         <Heart className="w-6 h-6 sm:w-8 sm:h-8 text-red-500" />
                       </div>
-                      <h4 className="font-bold text-[#333333] mb-2 text-sm sm:text-base">RECENT ACTIVITY</h4>
-                      <p className="text-xs sm:text-sm text-gray-600">See when they last used Tinder</p>
+                      <h4 className="font-bold text-[#333333] mb-2 text-sm sm:text-base">SUSPICIOUS ACTIVITY</h4>
+                      <p className="text-xs sm:text-sm text-gray-600">Consider unusual changes in behavior.</p>
                     </div>
                     <div className="text-center p-4 sm:p-6 bg-white rounded-2xl shadow-lg hover:shadow-xl transition-all duration-300">
                       <div className="w-12 h-12 sm:w-16 sm:h-16 bg-gradient-to-r from-purple-100 to-purple-200 rounded-2xl flex items-center justify-center mx-auto mb-3 sm:mb-4">
                         <MapPin className="w-6 h-6 sm:w-8 sm:h-8 text-purple-500" />
                       </div>
-                      <h4 className="font-bold text-[#333333] mb-2 text-sm sm:text-base">EXACT LOCATION</h4>
-                      <p className="text-xs sm:text-sm text-gray-600">Where they're scheduling the most dates</p>
+                      <h4 className="font-bold text-[#333333] mb-2 text-sm sm:text-base">DIGITAL BEHAVIOR</h4>
+                      <p className="text-xs sm:text-sm text-gray-600">Reflect on changes in digital habits.</p>
                     </div>
                     <div className="text-center p-4 sm:p-6 bg-white rounded-2xl shadow-lg hover:shadow-xl transition-all duration-300">
                       <div className="w-12 h-12 sm:w-16 sm:h-16 bg-gradient-to-r from-red-100 to-red-200 rounded-2xl flex items-center justify-center mx-auto mb-3 sm:mb-4">
                         <Camera className="w-6 h-6 sm:w-8 sm:h-8 text-red-500" />
                       </div>
-                      <h4 className="font-bold text-[#333333] mb-2 text-sm sm:text-base">INTIMATE PHOTOS</h4>
-                      <p className="text-xs sm:text-sm text-gray-600">All the photos they're showing</p>
+                      <h4 className="font-bold text-[#333333] mb-2 text-sm sm:text-base">SIGNS OF INFIDELITY</h4>
+                      <p className="text-xs sm:text-sm text-gray-600">Consider potential relationship warning signs.</p>
                     </div>
                     <div className="text-center p-4 sm:p-6 bg-white rounded-2xl shadow-lg hover:shadow-xl transition-all duration-300">
                       <div className="w-12 h-12 sm:w-16 sm:h-16 bg-gradient-to-r from-orange-100 to-orange-200 rounded-2xl flex items-center justify-center mx-auto mb-3 sm:mb-4">
                         <MessageCircle className="w-6 h-6 sm:w-8 sm:h-8 text-orange-500" />
                       </div>
-                      <h4 className="font-bold text-[#333333] mb-2 text-sm sm:text-base">EXPLICIT CONVERSATIONS</h4>
-                      <p className="text-xs sm:text-sm text-gray-600">What they're saying to others</p>
+                      <h4 className="font-bold text-[#333333] mb-2 text-sm sm:text-base">COMMUNICATION PATTERNS</h4>
+                      <p className="text-xs sm:text-sm text-gray-600">Reflect on changes in communication.</p>
                     </div>
                   </div>
 
-                  {/* Testimonials Section - Mobile Optimized with Real Avatars */}
-                  {/* Testimonials Section - Enhanced Authenticity */}
+                  {/* Customer experiences */}
                   <div className="text-center mb-8 sm:mb-12">
                     <h3 className="text-lg sm:text-2xl md:text-3xl font-bold text-[#333333] mb-6 sm:mb-8 px-2">
-                      DON'T STAY IN DOUBT – SEE WHAT OTHERS DISCOVERED
+                      CUSTOMER EXPERIENCES
                     </h3>
 
                     <div className="max-w-3xl mx-auto space-y-5 sm:space-y-6 mb-6 sm:mb-8">
-                      {/* Anna's Testimonial */}
-                      <div className="testimonial-card bg-white rounded-xl shadow-lg p-4 sm:p-5 flex items-start gap-4">
-                        <img
-                          src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8MHx8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80"
-                          alt="Foto de Anna"
-                          className="w-12 h-12 sm:w-14 sm:h-14 rounded-full object-cover flex-shrink-0 border-2 border-gray-200 shadow-sm"
-                          onError={(e) => {
-                            e.currentTarget.src =
-                              "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8MHx8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80"
-                          }}
-                        />
-                        <div className="flex-1 min-w-0 text-left">
-                          <div className="mb-2">
-                            <p className="font-bold text-[#333333] text-base sm:text-lg">Anna</p>
-                            <p className="text-xs sm:text-sm text-green-600 font-medium">✓ Verified User</p>
+                      {[1, 2, 3].map((number) => (
+                        <div key={number} className="testimonial-card bg-white rounded-xl shadow-lg p-4 sm:p-5 flex items-start gap-4">
+                          <div className="w-12 h-12 sm:w-14 sm:h-14 rounded-full flex items-center justify-center flex-shrink-0 border-2 border-gray-200 shadow-sm" aria-hidden="true">
+                            <User className="w-6 h-6 text-gray-400" />
                           </div>
-                          <div className="mb-3">
-                            <svg
-                              className="w-4 h-4 sm:w-5 sm:h-5 text-gray-400 float-left mr-1 mt-1"
-                              fill="currentColor"
-                              viewBox="0 0 24 24"
-                            >
-                              <path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h4v10h-10z" />
-                            </svg>
-                            <p className="text-[#444444] text-base sm:text-lg leading-relaxed font-normal">
-                              I thought he had uninstalled Tinder... But after the analysis, I saw he was still liking
-                              other women's profiles. It was a shock… But at least now I know the truth.
-                            </p>
-                          </div>
-                          <div className="flex items-center text-[#FFD700] text-sm sm:text-base gap-1">
-                            <span>⭐⭐⭐⭐⭐</span>
+                          <div className="flex-1 min-w-0 text-left">
+                            <div className="mb-2">
+                              <p className="font-bold text-[#333333] text-base sm:text-lg">Customer story</p>
+                            </div>
+                            <div className="mb-3">
+                              <p className="text-[#444444] text-base sm:text-lg leading-relaxed font-normal">
+                                No verified customer story is available yet.
+                              </p>
+                            </div>
                           </div>
                         </div>
-                      </div>
-
-                      {/* Charles's Testimonial */}
-                      <div className="testimonial-card bg-white rounded-xl shadow-lg p-4 sm:p-5 flex items-start gap-4">
-                        <img
-                          src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8MHx8fHx8fA%3D%3D&auto=format&fit=crop&w=687&q=80"
-                          alt="Foto de Charles"
-                          className="w-12 h-12 sm:w-14 sm:h-14 rounded-full object-cover flex-shrink-0 border-2 border-gray-200 shadow-sm"
-                          onError={(e) => {
-                            e.currentTarget.src =
-                              "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8MHx8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80"
-                          }}
-                        />
-                        <div className="flex-1 min-w-0 text-left">
-                          <div className="mb-2">
-                            <p className="font-bold text-[#333333] text-base sm:text-lg">Charles</p>
-                            <p className="text-xs sm:text-sm text-blue-600 font-medium">Analysis done in June 2025</p>
-                          </div>
-                          <div className="mb-3">
-                            <svg
-                              className="w-4 h-4 sm:w-5 sm:h-5 text-gray-400 float-left mr-1 mt-1"
-                              fill="currentColor"
-                              viewBox="0 0 24 24"
-                            >
-                              <path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h4v10h-10z" />
-                            </svg>
-                            <p className="text-[#444444] text-base sm:text-lg leading-relaxed font-normal">
-                              I was suspicious, but never had certainty... When I saw the report showing recent
-                              conversations, it hit me. I didn't want to believe it... But the data doesn't lie.
-                            </p>
-                          </div>
-                          <div className="flex items-center text-[#FFD700] text-sm sm:text-base gap-1">
-                            <span>⭐⭐⭐⭐⭐</span>
-                          </div>
-                        </div>
-                      </div>
-
-                      {/* Felicity's Testimonial */}
-                      <div className="testimonial-card bg-white rounded-xl shadow-lg p-4 sm:p-5 flex items-start gap-4">
-                        <img
-                          src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8MHx8fHx8fA%3D%3D&auto=format&fit=crop&w=688&q=80"
-                          alt="Foto de Felicity"
-                          className="w-12 h-12 sm:w-14 sm:h-14 rounded-full object-cover flex-shrink-0 border-2 border-gray-200 shadow-sm"
-                          onError={(e) => {
-                            e.currentTarget.src =
-                              "https://images.unsplash.com/photo-1534528741775-53994a69daeb?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8MHx8fHx8fA%3D%3D&auto=format&fit=crop&w=764&q=80"
-                          }}
-                        />
-                        <div className="flex-1 min-w-0 text-left">
-                          <div className="mb-2">
-                            <p className="font-bold text-[#333333] text-base sm:text-lg">Felicity</p>
-                            <p className="text-xs sm:text-sm text-green-600 font-medium">✓ Verified User</p>
-                          </div>
-                          <div className="mb-3">
-                            <svg
-                              className="w-4 h-4 sm:w-5 sm:h-5 text-gray-400 float-left mr-1 mt-1"
-                              fill="currentColor"
-                              viewBox="0 0 24 24"
-                            >
-                              <path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h4v10h-10z" />
-                            </svg>
-                            <p className="text-[#444444] text-base sm:text-lg leading-relaxed font-normal">
-                              I always trusted him... Until I started noticing some changes. I did the analysis on
-                              impulse... And what I found left me speechless. But I'd rather know the truth than live in
-                              doubt.
-                            </p>
-                          </div>
-                          <div className="flex items-center text-[#FFD700] text-sm sm:text-base gap-1">
-                            <span>⭐⭐⭐⭐⭐</span>
-                          </div>
-                        </div>
-                      </div>
+                      ))}
                     </div>
 
                     {/* Single CTA Button */}
@@ -795,7 +706,7 @@ export default function SigiloX() {
                       onClick={() => setCurrentStep("form")}
                       className="bg-gradient-to-r from-[#FF0066] to-[#FF3333] hover:from-[#FF0066] hover:to-[#FF3333] text-white font-bold py-3 sm:py-4 px-6 sm:px-8 text-base sm:text-lg rounded-2xl shadow-xl hover:shadow-2xl transform hover:scale-105 transition-all duration-300 w-full max-w-sm touch-manipulation"
                     >
-                      🔎 I WANT TO KNOW THE TRUTH
+                      I WANT TO KNOW THE TRUTH
                     </Button>
                   </div>
 
@@ -803,7 +714,7 @@ export default function SigiloX() {
                   <div className="text-center px-4">
                     <p className="text-xs text-gray-500 flex items-center justify-center gap-2 font-medium">
                       <Shield className="w-4 h-4" />
-                      100% confidential - they will NEVER know you checked
+                      This experience does not verify infidelity or access private activity.
                     </p>
                   </div>
                 </div>

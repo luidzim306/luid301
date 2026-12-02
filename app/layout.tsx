@@ -3,8 +3,8 @@ import type { Metadata } from "next"
 import "./globals.css"
 
 export const metadata: Metadata = {
-  title: "v0 App",
-  description: "Created with v0",
+  title: "Infidelity Pro",
+  description: "Explore relationship patterns and communication with Infidelity Pro.",
   generator: "v0.dev",
 }
 
